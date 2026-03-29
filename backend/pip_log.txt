@@ -1,0 +1,55 @@
+﻿Using pip 22.3.1 from C:\Users\user\Desktop\WebQL\backend\venv\lib\site-packages\pip (python 3.10)
+  Link requires a different Python (3.10.9 not in: '>=3.11'): https://files.pythonhosted.org/packages/33/6b/f2380b789ccd7236bd427dc27c7fcfe885b0649ea2ca5c71e58706d8efdb/tinyfish-0.2.2-py3-none-any.whl (from https://pypi.org/simple/tinyfish/) (requires-python:>=3.11)
+  Link requires a different Python (3.10.9 not in: '>=3.11'): https://files.pythonhosted.org/packages/bd/71/07d230fd61871e59b939e23200a0e38a9fd49b4fd132b4643db0a0fcc228/tinyfish-0.2.2.tar.gz (from https://pypi.org/simple/tinyfish/) (requires-python:>=3.11)
+  Link requires a different Python (3.10.9 not in: '>=3.11'): https://files.pythonhosted.org/packages/21/b4/23ce15e52a30bda71783cd4bcce5bb567753246ab72140f63c6bbc403a0c/tinyfish-0.2.3-py3-none-any.whl (from https://pypi.org/simple/tinyfish/) (requires-python:>=3.11)
+  Link requires a different Python (3.10.9 not in: '>=3.11'): https://files.pythonhosted.org/packages/6d/84/95848607e7c90ce320efa1e34ac41afdecbf49b6719f6e6f6c906ea4cd84/tinyfish-0.2.3.tar.gz (from https://pypi.org/simple/tinyfish/) (requires-python:>=3.11)
+  Link requires a different Python (3.10.9 not in: '>=3.11'): https://files.pythonhosted.org/packages/fc/ad/6210ddf5324b5adcdfce5006736edd77b2642c5c855f5fa410f6b085c1f7/tinyfish-0.2.4-py3-none-any.whl (from https://pypi.org/simple/tinyfish/) (requires-python:>=3.11)
+  Link requires a different Python (3.10.9 not in: '>=3.11'): https://files.pythonhosted.org/packages/11/0c/2ed6f57ad3247408da5a04acb9ab75f657f39afcb96469723cb27ded3d55/tinyfish-0.2.4.tar.gz (from https://pypi.org/simple/tinyfish/) (requires-python:>=3.11)
+.\venv\Scripts\pip.exe 
+: ERROR: Ignored the 
+following versions 
+that require a 
+different python 
+version: 0.2.2 
+Requires-Python 
+>=3.11; 0.2.3 
+Requires-Python 
+>=3.11; 0.2.4 
+Requires-Python >=3.11
+At line:1 char:1
++ 
+.\venv\Scripts\pip.exe 
+install tinyfish 
+--verbose 2>&1 | 
+Out-File -Fi ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (ERROR: Ignore   
+ d ...s-Python >=3.    
+11:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+ERROR: Could not find 
+a version that 
+satisfies the 
+requirement tinyfish 
+(from versions: none)
+ERROR: No matching 
+distribution found for 
+tinyfish
+
+[notice] A new release 
+of pip available: 
+22.3.1 -> 26.0.1
+[notice] To update, 
+run: C:\Users\user\Desk
+top\WebQL\backend\venv\
+Scripts\python.exe -m 
+pip install --upgrade 
+pip
